@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://fivesix-com-br.github.io/pf-kev/sitemap.xml
